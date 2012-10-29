@@ -2,55 +2,64 @@
 
 _Released October 29, 2012_
 
-- MDLAuthor
-  - (_added_) `authorWithName:`
-  - (_added_) `topAuthorsInPublicLibraryForCategory:upAndComing:success:failure:` [Stats Authors](http://apidocs.mendeley.com/home/public-resources/stats-authors)
+### MDLAuthor
 
-- MDLCategory
-  - (_added_) `categoryWithIdentifier:name:slug:`
-  - (_added_) `fetchCategoriesSuccess:failure:` [Search Categories](http://apidocs.mendeley.com/home/public-resources/search-categories)
-  - (_added_) `subcategoriesSuccess:failure:` [Search Subcategories](http://apidocs.mendeley.com/home/public-resources/search-subcategories)
-  - (_added_) `lastTagsInPublicLibrarSuccess:failure:` [Stats Tags](http://apidocs.mendeley.com/home/public-resources/stats-tags)
+- _added_ `authorWithName:`
+- _added_ `topAuthorsInPublicLibraryForCategory:upAndComing:success:failure:` [Stats Authors](http://apidocs.mendeley.com/home/public-resources/stats-authors)
 
-- MDLDocument
-  - (_added_) `documentWithTitle:success:failure:` [User Library Create Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-create-document)
-  - (_added_) `searchWithTerms:atPage:count:success:failure:` [Search Terms](http://apidocs.mendeley.com/home/public-resources/search-terms)
-  - (_added_) `searchWithGenericTerms:authors:title:year:tags:atPage:count:success:failure:` [Search Terms](http://apidocs.mendeley.com/home/public-resources/search-terms)
-  - (_added_) `searchTagged:category:subcategory:atPage:count:success:failure:` [Search Tagged](http://apidocs.mendeley.com/home/public-resources/search-tagged)
-  - (_added_) `searchAuthoredWithName:year:atPage:count:success:failure:` [Search Authored](http://apidocs.mendeley.com/home/public-resources/search-authored)
-  - (_added_) `topDocumentsInPublicLibraryForCategory:upAndComing:success:failure:` [Stats Papers](http://apidocs.mendeley.com/home/public-resources/stats-papers)
-  - (_added_) `uploadFileAtURL:success:failure:` [File Upload](http://apidocs.mendeley.com/home/user-specific-methods/file-upload)
-  - (_added_) `fetchDetailsSuccess:failure:` [Search details](http://apidocs.mendeley.com/home/public-resources/search-details)
-  - (_added_) `fetchRelatedDocumentsAtPage:count:success:failure:` [Search Related](http://apidocs.mendeley.com/home/public-resources/search-related)
+### MDLCategory
 
-- MDLGroup
-  - (_added_) `groupWithIdentifier:name:ownerName:category:`
-  - (_added_) `topGroupsInPublicLibraryForCategory:atPage:count:success:failure:` [Search Public Groups](http://apidocs.mendeley.com/home/public-resources/search-public-groups)
-  - (_added_) `fetchDetailsSuccess:failure:` [Public Groups Details](http://apidocs.mendeley.com/home/public-resources/public-groups-details)
-  - (_added_) `fetchPeopleSuccess:failure:` [Public Groups People](http://apidocs.mendeley.com/home/public-resources/public-groups-people)
+- _added_ `categoryWithI- dentifier:name:slug:`
+- _added_ `fetchCategoriesSuccess:failure:` [Search Categories](http://apidocs.mendeley.com/home/public-resources/search-categories)
+- _added_ `subcategoriesSuccess:failure:` [Search Subcategories](http://apidocs.mendeley.com/home/public-resources/search-subcategories)
+- _added_ `lastTagsInPublicLibrarSuccess:failure:` [Stats Tags](http://apidocs.mendeley.com/home/public-resources/stats-tags)
+
+### MDLDocument
+
+- _added_ `documentWithTitle:success:failure:` [User Library Create Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-create-document)
+- _added_ `searchWithTerms:atPage:count:success:failure:` [Search Terms](http://apidocs.mendeley.com/home/public-resources/search-terms)
+- _added_ `searchWithGenericTerms:authors:title:year:tags:atPage:count:success:failure:` [Search Terms](http://apidocs.mendeley.com/home/public-resources/search-terms)
+- _added_ `searchTagged:category:subcategory:atPage:count:success:failure:` [Search Tagged](http://apidocs.mendeley.com/home/public-resources/search-tagged)
+- _added_ `searchAuthoredWithName:year:atPage:count:success:failure:` [Search Authored](http://apidocs.mendeley.com/home/public-resources/search-authored)
+- _added_ `topDocumentsInPublicLibraryForCategory:upAndComing:success:failure:` [Stats Papers](http://apidocs.mendeley.com/home/public-resources/stats-papers)
+- _added_ `uploadFileAtURL:success:failure:` [File Upload](http://apidocs.mendeley.com/home/user-specific-methods/file-upload)
+- _added_ `fetchDetailsSuccess:failure:` [Search details](http://apidocs.mendeley.com/home/public-resources/search-details)
+- _added_ `fetchRelatedDocumentsAtPage:count:success:failure:` [Search Related](http://apidocs.mendeley.com/home/public-resources/search-related)
+
+### MDLGroup
+
+- _added_ `groupWithIdentifier:name:ownerName:category:`
+- _added_ `topGroupsInPublicLibraryForCategory:atPage:count:success:failure:` [Search Public Groups](http://apidocs.mendeley.com/home/public-resources/search-public-groups)
+- _added_ `fetchDetailsSuccess:failure:` [Public Groups Details](http://apidocs.mendeley.com/home/public-resources/public-groups-details)
+- _added_ `fetchPeopleSuccess:failure:` [Public Groups People](http://apidocs.mendeley.com/home/public-resources/public-groups-people)
   
-- MDLMendeleyAPIClient
-  - (_added_) `automaticAuthenticationEnabled`
-  - (_added_) `rateLimitRemainingForLatestRequest` [Rate Limiting](http://apidocs.mendeley.com/home/rate-limiting)
-  - (_added_) `sharedClient`
-  - (_added_) `getPublicPath:parameters:success:failure:`
-  - (_added_) `getPrivatePath:success:failure:`
-  - (_added_) `postPrivatePath:bodyKey:bodyContent:success:failure:`
-  - (_added_) `putPrivatePath:fileAtURL:success:failure:`
-  
-- MDLPublication
-  - (_added_) `publicationWithName:`
-  - (_added_) `topPublicationsInPublicLibraryForCategory:upAndComing:success:failure:` [Stats Publication Outlets](http://apidocs.mendeley.com/home/public-resources/stats-publication-outlets)
+### MDLMendeleyAPIClient
 
-- MDLSubcategory
-  - (_added_) `subcategoryWithIdentifier:name:slug:`
-
-- MDLTag
-  - (_added_) `tagWithName:count:`
-  - (_added_) `lastTagsInPublicLibraryForCategory:success:failure:` [Stats Tags](http://apidocs.mendeley.com/home/public-resources/stats-tags)
+- _added_ `automaticAuthenticationEnabled`
+- _added_ `rateLimitRemainingForLatestRequest` [Rate Limiting](http://apidocs.mendeley.com/home/rate-limiting)
+- _added_ `sharedClient`
+- _added_ `getPublicPath:parameters:success:failure:`
+- _added_ `getPrivatePath:success:failure:`
+- _added_ `postPrivatePath:bodyKey:bodyContent:success:failure:`
+- _added_ `putPrivatePath:fileAtURL:success:failure:`
   
-- MDLUser
-  - (_added_) `userWithIdentifier:name:`
-  - (_added_) `fetchMyUserProfileSuccess:failure:` [Profile Information](http://apidocs.mendeley.com/home/user-specific-methods/profile-information)
-  - (_added_) `fetchProfileSuccess:failure:` [Profile Information](http://apidocs.mendeley.com/home/user-specific-methods/profile-information)
+### MDLPublication
+
+- _added_ `publicationWithName:`
+- _added_ `topPublicationsInPublicLibraryForCategory:upAndComing:success:failure:` [Stats Publication Outlets](http://apidocs.mendeley.com/home/public-resources/stats-publication-outlets)
+
+### MDLSubcategory
+
+- _added_ `subcategoryWithIdentifier:name:slug:`
+
+### MDLTag
+
+- _added_ `tagWithName:count:`
+- _added_ `lastTagsInPublicLibraryForCategory:success:failure:` [Stats Tags](http://apidocs.mendeley.com/home/public-resources/stats-tags)
+  
+### MDLUser
+
+- _added_ `userWithIdentifier:name:`
+- _added_ `fetchMyUserProfileSuccess:failure:` [Profile Information](http://apidocs.mendeley.com/home/user-specific-methods/profile-information)
+- _added_ `fetchProfileSuccess:failure:` [Profile Information](http://apidocs.mendeley.com/home/user-specific-methods/profile-information)
 
