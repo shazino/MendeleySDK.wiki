@@ -63,3 +63,18 @@ _Released October 29, 2012_
 - _added_ `fetchMyUserProfileSuccess:failure:` [Profile Information](http://apidocs.mendeley.com/home/user-specific-methods/profile-information)
 - _added_ `fetchProfileSuccess:failure:` [Profile Information](http://apidocs.mendeley.com/home/user-specific-methods/profile-information)
 
+## v0.2
+
+_Released November 8, 2012_
+
+### MDLAuthor
+
+- _added_ `topAuthorsInUserLibrarySuccess:failure:` [User Authors Stats](http://apidocs.mendeley.com/home/user-specific-methods/user-authors-stats)
+
+### MDLPublication
+
+- _added_ `topPublicationsInUserLibrarySuccess:failure:` [User Publication Outlets Stats](http://apidocs.mendeley.com/home/user-specific-methods/user-publication-outlets-stats)
+
+### MDLTag
+
+- _added_ `lastTagsInUserLibrarySuccess:failure:` [User Tags Stats](http://apidocs.mendeley.com/home/user-specific-methods/user-tags-stats)
