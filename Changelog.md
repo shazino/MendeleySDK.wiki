@@ -78,3 +78,29 @@ _Released November 8, 2012_
 ### MDLTag
 
 - _added_ `lastTagsInUserLibrarySuccess:failure:` [User Tags Stats](http://apidocs.mendeley.com/home/user-specific-methods/user-tags-stats)
+
+## v0.3
+
+_Released November 15, 2012_
+
+### MDLDocument
+
+- _added_ `files`
+- _added_ `isInUserLibrary`
+- _added_ `fetchDocumentsInUserLibraryAtPage:count:success:failure:` [User Library](http://apidocs.mendeley.com/home/user-specific-methods/user-library)
+- _added_ `fetchAuthoredDocumentsInUserLibraryAtPage:count:success:failure:` [User Authored](http://apidocs.mendeley.com/home/user-specific-methods/user-authored)
+- _added_ `deleteSuccess:failure:` [Delete Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-remove-document)
+- _updated_ `fetchDetailsSuccess:failure:` [User Library Document Details](http://apidocs.mendeley.com/home/user-specific-methods/user-library-document-details)
+
+### MDLFile
+
+- _added_ `fileWithDateAdded:extension:hash:size:document:`
+- _added_ `downloadToFileAtPath:success:failure:` [Download file](http://apidocs.mendeley.com/home/user-specific-methods/download-file)
+
+### MDLMendeleyAPIClient
+
+- _added_ `getPath:requiresAuthentication:parameters:success:failure:`
+- _added_ `getPath:requiresAuthentication:parameters:outputStreamToFileAtPath:success:failure:`
+- _added_ `deletePrivatePath:parameters:success:failure:`
+- _removed_ `getPublicPath:parameters:success:failure:`
+- _removed_ `getPrivatePath:success:failure:`
