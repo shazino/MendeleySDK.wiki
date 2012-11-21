@@ -104,3 +104,37 @@ _Released November 15, 2012_
 - _added_ `deletePrivatePath:parameters:success:failure:`
 - _removed_ `getPublicPath:parameters:success:failure:`
 - _removed_ `getPrivatePath:success:failure:`
+
+## v0.4
+
+_Released November 21, 2012_
+
+### MDLDocument
+
+- _added_ `group`
+- _updated_ `fetchDetailsSuccess:failure:` [Group Document Details](http://apidocs.mendeley.com/home/user-specific-methods/group-document-details)
+
+### MDLFolder
+
+- _added_ `createFolderWithName:parent:success:failure:` [Create Folder](http://apidocs.mendeley.com/user-library-create-folder)
+- _added_ `fetchFoldersInUserLibrarySuccess:failure:` [Folders](http://apidocs.mendeley.com/home/user-specific-methods/user-library-folder)
+- _added_ `fetchDocumentsAtPage:count:success:failure:` [User Library Folder Documents](http://apidocs.mendeley.com/user-library-folder-documents)
+- _added_ `addDocument:success:failure:` [User Library Add document to folder](http://apidocs.mendeley.com/user-library-add-document-to-folder)
+- _added_ `deleteSuccess:failure:` [Delete Folder](http://apidocs.mendeley.com/user-library-delete-folder)
+- _added_ `removeDocument:success:failure:` [Delete document from folder](http://apidocs.mendeley.com/user-library-delete-document-from-folder)
+
+### MDLGroup
+
+- _added_ `type`
+- _added_ `fetchGroupsInUserLibrarySuccess:failure:` [User Library Groups](http://apidocs.mendeley.com/home/user-specific-methods/user-library-groups)
+- _added_ `fetchDocumentsAtPage:count:success:failure:` [Public Groups Documents](http://apidocs.mendeley.com/home/public-resources/public-groups-documents), [User Library Group Documents](http://apidocs.mendeley.com/home/user-specific-methods/user-library-group-documents)
+- _added_ `createGroupWithName:type:success:failure:` [User Library Create Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-create-document)
+- _added_ `deleteSuccess:failure:` [Delete Group](http://apidocs.mendeley.com/home/user-specific-methods/user-library-delete-group)
+- _added_ `leaveSuccess:failure:` [Delete Group](http://apidocs.mendeley.com/home/user-specific-methods/user-library-delete-group)
+- _added_ `unfollowSuccess:failure:` [Delete Group](http://apidocs.mendeley.com/home/user-specific-methods/user-library-delete-group)
+- _updated_ `fetchPeopleSuccess:failure:` [User Library Group People](http://apidocs.mendeley.com/home/user-specific-methods/user-library-group-people)
+
+### MDLUser
+
+- _added_ `fetchContactsSuccess:failure:` [User Profile Contacts](http://apidocs.mendeley.com/home/user-specific-methods/user-profile-contacts)
+- _added_ `sendContactRequestSuccess:failure:` [User Profile Add Contact](http://apidocs.mendeley.com/home/user-specific-methods/user-profile-add-contact)
