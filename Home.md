@@ -1,4 +1,4 @@
 Welcome to the MendeleySDK wiki!
 
-- [Changelog](Changelog)
-- [Contribute](Contribute)
+- [Changelog](wiki/Changelog)
+- [Contribute](wiki/Contribute)
