@@ -8,7 +8,6 @@ Using Git, you can download MendeleySDK (dependencies included) with just one co
 git clone --recursive git@github.com:shazino/MendeleySDK.git
 ```
 
-
 ## Configuration
 
 1/ Create a new project with Xcode (with ARC enabled).
@@ -19,11 +18,7 @@ git clone --recursive git@github.com:shazino/MendeleySDK.git
 - MendeleySDK/AFOAuth1Client/AFOAuth1Client/*
 - MendeleySDK/AFOAuth1Client/AFNetworking/AFNetworking/*
 
-3/ At this point, AFOAuth1Client and AFNetworking don’t use ARC, so you’ll need to set the `-fno-objc-arc` compiler flag for all their files (as explained [here](http://stackoverflow.com/questions/6646052/how-can-i-disable-arc-for-a-single-file-in-a-project)).
-
-![Disable ARC for AFOAuth1Client and AFNetworking](https://github.com/shazino/MendeleySDK/wiki/images/Xcode-disable-ARC.png)
-
-4/ Define your API consumer key and secret (in your AppDelegate.m, for instance):
+3/ Define your API consumer key and secret (in your AppDelegate.m, for instance):
 
 ```objective-c
 NSString * const kMDLConsumerKey    = @"###my_consumer_key###";
@@ -32,7 +27,7 @@ NSString * const kMDLConsumerSecret = @"###my_consumer_secret###";
 
 If you don’t have a consumer key and secret, go to the [Mendeley Developers Portal](http://dev.mendeley.com/applications/register/) and register your application first.
 
-5/ The Mendeley Open API uses [3leg OAuth 1.0](http://apidocs.mendeley.com/home/authentication) authentication. In order to gain access to protected resources, your application will open Mobile Safari and prompt for user credentials. iOS will then switch back to your application using a custom URL scheme. It means that you need to set it up in your Xcode project.
+4/ The Mendeley Open API uses [3leg OAuth 1.0](http://apidocs.mendeley.com/home/authentication) authentication. In order to gain access to protected resources, your application will open Mobile Safari and prompt for user credentials. iOS will then switch back to your application using a custom URL scheme. It means that you need to set it up in your Xcode project.
 
 - Open the project editor, select your main target, click the Info button.
 - Add a URL Type, and type a unique URL scheme (for instance ’mymendeleyclient’).
