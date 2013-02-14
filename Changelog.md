@@ -138,3 +138,20 @@ _Released November 21, 2012_
 
 - _added_ `fetchContactsSuccess:failure:` [User Profile Contacts](http://apidocs.mendeley.com/home/user-specific-methods/user-profile-contacts)
 - _added_ `sendContactRequestSuccess:failure:` [User Profile Add Contact](http://apidocs.mendeley.com/home/user-specific-methods/user-profile-add-contact)
+
+## v1.0
+
+_Released January 22, 2013_
+
+## v1.1
+
+_Work in progress_
+
+### MDLDocument
+
+- _added_ `read`
+- _added_ `starred`
+- _added_ `pages`
+- _added_ `volume`
+- _added_ `markAsRead:success:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
+- _added_ `markAsStarred:success:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
