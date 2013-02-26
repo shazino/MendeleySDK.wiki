@@ -149,15 +149,17 @@ _Work in progress_
 
 ### MDLDocument
 
+- _added_ `addedDate`
+- _added_ `deletionPending`
+- _added_ `folderIdentifier`
+- _added_ `issue`
+- _added_ `keywords`
+- _added_ `pages`
 - _added_ `read`
 - _added_ `starred`
-- _added_ `pages`
-- _added_ `issue`
-- _added_ `volume`
-- _added_ `addedDate`
-- _added_ `folderIdentifier`
-- _added_ `deletionPending`
+- _added_ `tags`
 - _added_ `version`
+- _added_ `volume`
 - _added_ `markAsRead:success:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
 - _added_ `markAsStarred:success:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
 
