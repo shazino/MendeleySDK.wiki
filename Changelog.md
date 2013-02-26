@@ -165,4 +165,5 @@ _Work in progress_
 
 ### MDLMendeleyAPIClient
 
+_ _added_ `authenticateWithSuccess:failure:`
 - _added_ `resetSharedClient`
