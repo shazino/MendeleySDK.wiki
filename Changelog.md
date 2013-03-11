@@ -150,16 +150,33 @@ _Work in progress_
 ### MDLDocument
 
 - _added_ `addedDate`
+- _added_ `modifiedDate`
+- _added_ `identifiers`
+- _added_ `canonicalIdentifier`
+- _added_ `PubMedIdentifier`
 - _added_ `deletionPending`
-- _added_ `folderIdentifier`
+- _added_ `foldersIdentifiers`
 - _added_ `issue`
+- _added_ `discipline`
+- _added_ `subdiscipline`
+- _added_ `institution`
+- _added_ `notes`
+- _added_ `cast`
+- _added_ `editors`
+- _added_ `producers`
+- _added_ `translators`
 - _added_ `keywords`
 - _added_ `pages`
+- _added_ `authored`
 - _added_ `read`
 - _added_ `starred`
 - _added_ `tags`
+- _added_ `publicationOutlet`
+- _added_ `publisher`
+- _added_ `URL`
 - _added_ `version`
 - _added_ `volume`
+- _renamed_ `mendeleyURL` to `MendeleyURL`
 - _added_ `markAsRead:success:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
 - _added_ `markAsStarred:success:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
 - _added_ `moveToTrashSuccess:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
