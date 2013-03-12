@@ -195,3 +195,4 @@ _Work in progress_
 - _added_ `contactPhone`
 - _added_ `contactWebpage`
 - _added_ `contactZIPCode`
+- _renamed_ `mendeleyURL` to `MendeleyURL`
