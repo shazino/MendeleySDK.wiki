@@ -185,3 +185,13 @@ _Work in progress_
 
 - _added_ `authenticateWithSuccess:failure:`
 - _added_ `resetSharedClient`
+
+### MDLUser
+
+- _added_ `contactAddress`
+- _added_ `contactEmail`
+- _added_ `contactFax`
+- _added_ `contactMobile`
+- _added_ `contactPhone`
+- _added_ `contactWebpage`
+- _added_ `contactZIPCode`
