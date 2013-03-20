@@ -170,6 +170,7 @@ _Work in progress_
 - _added_ `authored`
 - _added_ `read`
 - _added_ `starred`
+- _added_ `openAccess`
 - _added_ `tags`
 - _added_ `publicationOutlet`
 - _added_ `publisher`
