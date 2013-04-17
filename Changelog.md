@@ -177,7 +177,6 @@ _Work in progress_
 - _added_ `URL`
 - _added_ `version`
 - _added_ `volume`
-- _renamed_ `mendeleyURL` to `MendeleyURL`
 - _added_ `markAsRead:success:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
 - _added_ `markAsStarred:success:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
 - _added_ `moveToTrashSuccess:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
@@ -196,4 +195,3 @@ _Work in progress_
 - _added_ `contactPhone`
 - _added_ `contactWebpage`
 - _added_ `contactZIPCode`
-- _renamed_ `mendeleyURL` to `MendeleyURL`
