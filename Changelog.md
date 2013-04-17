@@ -180,11 +180,15 @@ _Work in progress_
 - _added_ `markAsRead:success:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
 - _added_ `markAsStarred:success:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
 - _added_ `moveToTrashSuccess:failure:` [User Library Update Document](http://apidocs.mendeley.com/home/user-specific-methods/user-library-update-document)
+- _renamed_ `kMDLDocumentTypeGeneric` to `MDLDocumentTypeGeneric`
 
 ### MDLMendeleyAPIClient
 
 - _added_ `authenticateWithSuccess:failure:`
 - _added_ `resetSharedClient`
+- _renamed_ `kMDLConsumerKey` to `MDLConsumerKey`
+- _renamed_ `kMDLConsumerSecret` to `MDLConsumerSecret`
+- _renamed_ `kMDLURLScheme` to `MDLURLScheme`
 
 ### MDLUser
 
