@@ -185,6 +185,7 @@ _Work in progress_
 ### MDLMendeleyAPIClient
 
 - _added_ `authenticateWithSuccess:failure:`
+- _added_ `authenticateWithWebAuthorizationCallback:success:failure:`
 - _added_ `resetSharedClient`
 - _renamed_ `kMDLConsumerKey` to `MDLConsumerKey`
 - _renamed_ `kMDLConsumerSecret` to `MDLConsumerSecret`
