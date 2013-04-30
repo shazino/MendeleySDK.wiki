@@ -145,7 +145,7 @@ _Released January 22, 2013_
 
 ## v1.1
 
-_Work in progress_
+_Released April 30, 2013_
 
 ### MDLDocument
 
