@@ -1,3 +1,7 @@
+## v1.2
+
+_Work in progress_
+
 ## v1.1
 
 _Released April 30, 2013_
