@@ -2,6 +2,16 @@
 
 _Work in progress_
 
+### MDLFile
+
+- _removed_ `downloadToFileAtPath:success:failure:`
+- _added_ `downloadToFileAtPath:progress:success:failure:`
+
+### MDLMendeleyAPIClient
+
+- _removed_ `getPath:requiresAuthentication:parameters:outputStreamToFileAtPath:success:failure:`
+- _added_ `getPath:requiresAuthentication:parameters:outputStreamToFileAtPath:progress:success:failure:`
+
 ## v1.1
 
 _Released April 30, 2013_
