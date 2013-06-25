@@ -4,7 +4,7 @@ _Work in progress_
 
 ### MDLDocument
 
-- _added_ `importToUserLibraryWithSuccess:failure:` [API documentation:  ‎User Library Create Document‎ > ‎By Canonical ID](http://apidocs.mendeley.com/home/user-specific-methods/user-library-create-document/by-canonical-id)
+- _added_ `importToUserLibrarySuccess:failure:` [API documentation:  ‎User Library Create Document‎ > ‎By Canonical ID](http://apidocs.mendeley.com/home/user-specific-methods/user-library-create-document/by-canonical-id)
 
 ### MDLFile
 
