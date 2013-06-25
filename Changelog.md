@@ -1,6 +1,6 @@
 ## v1.2
 
-_Work in progress_
+_Released June 25, 2013_
 
 ### MDLDocument
 
