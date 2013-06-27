@@ -1,3 +1,18 @@
+## v1.3
+
+_Work in Progress_
+
+### MDLDocument
+
+- _updated_ `uploadFileAtURL:success:failure:`
+
+### MDLMendeleyAPIClient
+
+- _updated_ `getPath:requiresAuthentication:parameters:success:failure:`
+- _updated_ `postPath:bodyKey:bodyContent:success:failure:`
+- _updated_ `deletePath:parameters:success:failure:`
+- _updated_ `putPath:fileAtURL:success:failure:`
+
 ## v1.2
 
 _Released June 25, 2013_
