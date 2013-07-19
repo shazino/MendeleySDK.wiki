@@ -5,6 +5,7 @@ _Work in Progress_
 ### MDLDocument
 
 - _added_ `updateDetailsSuccess:failure:`
+- _updated_ `URL`
 - _updated_ `uploadFileAtURL:success:failure:`
 
 ### MDLMendeleyAPIClient
