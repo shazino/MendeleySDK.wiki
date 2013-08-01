@@ -2,6 +2,12 @@
 
 _Work in Progress_
 
+### MDLAuthor
+
+- _added_ `forename`
+- _added_ `surname`
+- _added_ `authorWithForename:surname:`
+
 ### MDLDocument
 
 - _removed_ `URL`
