@@ -12,6 +12,7 @@ _Work in Progress_
 
 - _removed_ `URL`
 - _added_ `URLs`
+- _added_ `citationKey`
 - _added_ `createDocument:success:failure:`
 - _added_ `updateDetailsSuccess:failure:`
 - _updated_ `uploadFileAtURL:success:failure:`
