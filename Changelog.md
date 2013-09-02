@@ -1,6 +1,6 @@
 ## v1.3
 
-_Work in Progress_
+_Released September 2, 2013_
 
 ### MDLAuthor
 
