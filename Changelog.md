@@ -1,3 +1,15 @@
+## v1.3.2
+
+_Released January 24, 2014_
+
+### MDLDocument
+
+- _fixed_ `abstract`
+
+### MDLMendeleyAPIClient
+
+- _added_ `fixedTimestamp`
+
 ## v1.3.1
 
 _Released October 14, 2013_
