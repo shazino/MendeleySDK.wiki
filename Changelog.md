@@ -1,3 +1,9 @@
+## v1.3.1
+
+_Released October 14, 2013_
+
+- bug fixes
+
 ## v1.3
 
 _Released September 2, 2013_
