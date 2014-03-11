@@ -1,3 +1,12 @@
+## v1.5
+
+_Work in progress_
+
+### MDLMendeleyAPIClient
+
+- OAuth 2.0 support
+
+
 ## v1.3.2
 
 _Released January 24, 2014_
@@ -10,11 +19,13 @@ _Released January 24, 2014_
 
 - _added_ `fixedTimestamp`
 
+
 ## v1.3.1
 
 _Released October 14, 2013_
 
 - bug fixes
+
 
 ## v1.3
 
@@ -42,6 +53,7 @@ _Released September 2, 2013_
 - _updated_ `deletePath:parameters:success:failure:`
 - _updated_ `putPath:fileAtURL:success:failure:`
 
+
 ## v1.2
 
 _Released June 25, 2013_
@@ -59,6 +71,7 @@ _Released June 25, 2013_
 
 - _removed_ `getPath:requiresAuthentication:parameters:outputStreamToFileAtPath:success:failure:`
 - _added_ `getPath:requiresAuthentication:parameters:outputStreamToFileAtPath:progress:success:failure:`
+
 
 ## v1.1
 
@@ -118,9 +131,11 @@ _Released April 30, 2013_
 - _added_ `contactWebpage`
 - _added_ `contactZIPCode`
 
+
 ## v1.0
 
 _Released January 22, 2013_
+
 
 ## v0.4
 
@@ -156,6 +171,7 @@ _Released November 21, 2012_
 - _added_ `fetchContactsSuccess:failure:` [User Profile Contacts](http://apidocs.mendeley.com/home/user-specific-methods/user-profile-contacts)
 - _added_ `sendContactRequestSuccess:failure:` [User Profile Add Contact](http://apidocs.mendeley.com/home/user-specific-methods/user-profile-add-contact)
 
+
 ## v0.3
 
 _Released November 15, 2012_
@@ -182,6 +198,7 @@ _Released November 15, 2012_
 - _removed_ `getPublicPath:parameters:success:failure:`
 - _removed_ `getPrivatePath:success:failure:`
 
+
 ## v0.2
 
 _Released November 8, 2012_
@@ -197,6 +214,7 @@ _Released November 8, 2012_
 ### MDLTag
 
 - _added_ `lastTagsInUserLibrarySuccess:failure:` [User Tags Stats](http://apidocs.mendeley.com/home/user-specific-methods/user-tags-stats)
+
 
 ## v0.1
 
