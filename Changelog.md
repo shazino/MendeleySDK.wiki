@@ -7,6 +7,16 @@ _Work in progress_
 - OAuth 2.0 support
 
 
+## v1.4
+
+_Released March 19, 2014_
+
+### MDLUser
+
+- _removed_ `fetchContactsSuccess:failure:`
+- _removed_ `sendContactRequestSuccess:failure:`
+
+
 ## v1.3.2
 
 _Released January 24, 2014_
