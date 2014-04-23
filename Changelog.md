@@ -6,6 +6,14 @@ _Work in progress_
 
 - OAuth 2.0 support
 
+### MDLDocument
+
+- _updated_ `uploadFileAtURL:success:failure:`
+
+### MDLGroup
+
+- _added_ `fetchFoldersSuccess:failure:`
+
 
 ## v1.4
 
