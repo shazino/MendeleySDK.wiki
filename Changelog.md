@@ -1,6 +1,6 @@
 ## v1.5
 
-_Work in progress_
+_Released May 5, 2014_
 
 ### MDLMendeleyAPIClient
 
