@@ -1,3 +1,19 @@
+## v2.0
+
+_Work in progress_
+
+**Major release, incompatible with previous versions**
+
+- Migrate to new Mendeley API
+
+
+## v1.5.1
+
+_Released October 22, 2014_
+
+- Bug fixes
+
+
 ## v1.5
 
 _Released May 5, 2014_
